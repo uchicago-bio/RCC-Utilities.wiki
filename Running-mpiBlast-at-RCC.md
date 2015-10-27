@@ -34,4 +34,5 @@ sinteractive --partition=bigmem --nodes=1 --exclusive --time=03:00:00
 mpiformatdb --nfrags=32 -i nr -o T 
 ``` 
 
-* Edit the slurm submission script accordingly.  For example, if we have 2 nodes with the number of tasks per node equal to 8, we will have an MPI rank of 16.  2 task are dedicated to the super master and master, which leaves 14 workers to do the searching.  
+## Step 3.  Slurm Script
+Edit the slurm submission script accordingly.  For example, if we have 2 nodes with the number of tasks per node equal to 8, we will have an MPI rank of 16.  2 task are dedicated to the super master and master, which leaves 14 workers to do the searching.  
