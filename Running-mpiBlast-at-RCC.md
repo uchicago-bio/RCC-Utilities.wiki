@@ -22,11 +22,16 @@ The default `nr` database at RCC does not work with `mpiBlast`.  You will need t
 wget ftp.ncbi.nlm.nih.gov/blast/db/FASTA/nr.gz
 gunzip nr.gz
 ```
-* Format it for `mpiBlast`.  In this case we are creating 14 fragments.  Move it to our shared location.  This can take considerable time (hours).
+* Format it for `mpiBlast`.  In this case we are creating 14 fragments.  Move it to our shared location.  This can take considerable time (hours).  You should format for the exact number of nodes you are using, or a multiple of it.
 ```
 mpiformatdb --nfrags=14 -i nr -o
 mv nr* /scratch/midway/abinkowski/mpiblast
 ```
 
-* Edit the slurm submission script accordingly.  For example, if we have 2 nodes with the number of tasks per node equal to 8, we will have an MPI rank of 16.  2 task are dedicated to the super master and master, which leaves 14 workers to do the searching.  
+* It is possible that the machine you are running on does not have enough memory to run the `nr` database.  If so, you can run an interactive job on a big memory node.
+```
+sinteractive --partition=bigmem --nodes=1 --exclusive --time=03:00:00
+mpiformatdb --nfrags=32 -i nr -o T 
+``` 
 
+* Edit the slurm submission script accordingly.  For example, if we have 2 nodes with the number of tasks per node equal to 8, we will have an MPI rank of 16.  2 task are dedicated to the super master and master, which leaves 14 workers to do the searching.  
