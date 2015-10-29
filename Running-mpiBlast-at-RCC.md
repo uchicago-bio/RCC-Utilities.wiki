@@ -35,7 +35,7 @@ mpiformatdb --nfrags=32 -i nr -o T
 ``` 
 
 ## Step 2.5 (Use the database I created)
-I created files at `/project/mpcs56420/databases/`.  You should copy these files to '/scratch/midway/cnetid/mpiblast/db`.
+I created files at `/project/mpcs56420/databases/`.  You should copy these files to `/scratch/midway/cnetid/mpiblast/db`.
 
 
 ## Step 3.  Slurm Script
