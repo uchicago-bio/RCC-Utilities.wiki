@@ -15,7 +15,7 @@ Local=/scratch/midway/abinkowski/mpiblast
 You will need to set up the directories under your own `/scratch/` directory.
 
 
-### Step 2. Set up a database
+### Step 2. Set up a database (See step 2.5 first)
 The default `nr` database at RCC does not work with `mpiBlast`.  You will need to create one for yourself and make sure that it is in an accessible location.
 * Get a database.  In this case, we are downloading nr from NCBI.
 ```
@@ -35,7 +35,7 @@ mpiformatdb --nfrags=32 -i nr -o T
 ``` 
 
 ## Step 2.5 (Use the database I created)
-I created files at `/project/mpcs56420/databases/`.  You should copy these files to `/scratch/midway/cnetid/mpiblast/db`.
+I created a database at `/project/mpcs56420/databases/pdb/`.  You should copy all of these files to `/scratch/midway/cnetid/mpiblast/db` to use.  The `nr` database hosted at RCC is not compatible with this version of `epiblast`.
 
 
 ## Step 3.  Slurm Script
