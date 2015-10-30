@@ -39,4 +39,4 @@ I created a database at `/project/mpcs56420/databases/pdb/`.  You should copy al
 
 
 ## Step 3.  Slurm Script
-Edit the slurm submission script accordingly.  For example, if we have 2 nodes with the number of tasks per node equal to 8, we will have an MPI rank of 16.  2 task are dedicated to the super master and master, which leaves 14 workers to do the searching.  
+Edit the [slurm submission script](https://github.com/uchicago-bio/RCC-Utilities/blob/master/mpiblast.sbatch) accordingly.  For example, if we have 2 nodes with the number of tasks per node equal to 8, we will have an MPI rank of 16.  Don't forget to update any place where you need to substitute your cnetid for your cnetid.
