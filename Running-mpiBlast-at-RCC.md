@@ -35,7 +35,10 @@ mpiformatdb --nfrags=32 -i nr -o T
 ``` 
 
 ## Step 2.5 (Use the database I created)
-I created a database at `/project/mpcs56420/databases/pdb/`.  You should copy all of these files to `/scratch/midway/cnetid/mpiblast/db` to use.  The `nr` database hosted at RCC is not compatible with this version of `epiblast`.
+I created a database at `/project/mpcs56420/databases/pdb/`.  This is a version of the Protein Data Bank.  You should copy all of these files to `/scratch/midway/cnetid/mpiblast/db` to use.  The `nr` database hosted at RCC is not compatible with this version of `mpiBlast`.
+```
+cp /project/mpcs56420/databases/pdb/* /scratch/midway/cnetid/mpiblast/db
+```
 
 
 ## Step 3.  Slurm Script
