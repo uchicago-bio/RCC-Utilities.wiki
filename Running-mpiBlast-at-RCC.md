@@ -12,7 +12,7 @@ BLASTMAT=/software/mpiblast-trunk-el6-x86_64/data/
 Shared=/scratch/midway/abinkowski/mpiblast
 Local=/scratch/midway/abinkowski/mpiblast
 ```
-You will need to set up the `epiblast` directories under your own `/scratch/` directory.
+You will need to set up the `mpiblast` directories under your own `/scratch/` directory.
 
 
 ### Step 2. Set up a database (See step 2.5 first)
