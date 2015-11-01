@@ -9,7 +9,7 @@ BLASTDB=/scratch/midway/abinkowski/mpiblast/db
 BLASTMAT=/software/mpiblast-trunk-el6-x86_64/data/
 
 [mpiBLAST]
-Shared=/scratch/midway/abinkowski/mpiblast
+Shared=/scratch/midway/abinkowski/mpiblast/db
 Local=/scratch/midway/abinkowski/mpiblast
 ```
 You will need to set up the `mpiblast` directories under your own `/scratch/` directory.
