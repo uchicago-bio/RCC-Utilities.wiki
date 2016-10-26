@@ -5,14 +5,28 @@ You will need to set up a `.ncbirc` file in your `/home/` directory.  This file 
 Data=/software/mpiblast-trunk-el6-x86_64/data/
 
 [BLAST]
-BLASTDB=/scratch/midway/abinkowski/mpiblast/db
+# Pdb-subset database 
+# BLASTDB=/scratch/midway/abinkowski/mpiblast/db
+BLASTDB=/project/mpcs56420/databases/mpiblast-nr
+
+### BLASTMAT - is in 99% of use cases the same as the "Data" above, where matrices are stored.
 BLASTMAT=/software/mpiblast-trunk-el6-x86_64/data/
 
 [mpiBLAST]
-Shared=/scratch/midway/abinkowski/mpiblast/db
+# Path for pdf-subset database
+#Shared=/scratch/midway/abinkowski/mpiblast/db
+Shared=/project/mpcs56420/databases/mpiblast-nr
 Local=/scratch/midway/abinkowski/mpiblast
+### Shared - is some dir where you want to read/write database files
+### Local - is a dir on the local node, so somewhere under /scratch should be fine
 ```
+
 You will need to set up the `mpiblast` directories under your own `/scratch/` directory.
+
+```bash
+cs /scratch/midway/cnetid/
+mkdir mpiblast
+```
 
 
 ### Step 2. Set up a database (See step 2.5 first)
