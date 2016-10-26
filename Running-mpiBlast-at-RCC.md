@@ -13,12 +13,13 @@ BLASTDB=/project/mpcs56420/databases/mpiblast-nr
 BLASTMAT=/software/mpiblast-trunk-el6-x86_64/data/
 
 [mpiBLAST]
-# Path for pdf-subset database
-#Shared=/scratch/midway/abinkowski/mpiblast/db
-Shared=/project/mpcs56420/databases/mpiblast-nr
-Local=/scratch/midway/abinkowski/mpiblast
 ### Shared - is some dir where you want to read/write database files
-### Local - is a dir on the local node, so somewhere under /scratch should be fine
+# Path for pdf-subset database
+# Shared=/scratch/midway/abinkowski/mpiblast/db
+Shared=/project/mpcs56420/databases/mpiblast-nr
+
+### Local - is a dir  that can be seen on local node, so somewhere under /scratch should be fine
+Local=/scratch/midway/abinkowski/mpiblast
 ```
 
 You will need to set up the `mpiblast` directories under your own `/scratch/` directory.
