@@ -33,10 +33,10 @@ mkdir mpiblast
 Edit the [slurm submission script](https://github.com/uchicago-bio/RCC-Utilities/blob/master/mpiblast.sbatch) accordingly.  For example, if we have 2 nodes with the number of tasks per node equal to 8, we will have an MPI rank of 16.  Don't forget to update any place where you need to substitute your cnetid for your cnetid.
 
 
-
+***
 
 # Optional Step.  Create a mpi compliant database #
-Step 2 and 2.5 are only necessary if you need to create a mpi compliant database.  There is already one created for the assignment. ##
+Step 2 and 2.5 are only necessary if you need to create a mpi compliant database.  There is already one created for the assignment.
 
 ### Step 2. Set up a database (See step 2.5 first)
 The default `nr` database at RCC does not work with `mpiBlast`.  You will need to create one for yourself and make sure that it is in an accessible location.
