@@ -1,5 +1,5 @@
 ## Step 1. Set up a .ncbirc file
-You will need to set up a `.ncbirc` file in your `/home/` directory.  This file gets exported to the worker nodes so that they know where to find external files necessary to run a job.  Here is an example file:
+You will need to create  a text file name `.ncbirc` file in your `/home/` directory.  This file gets exported to the worker nodes so that they know where to find external files necessary to run a job.  Here is an example file:
 ```
 [NCBI]
 Data=/software/mpiblast-trunk-el6-x86_64/data/
@@ -29,7 +29,7 @@ cs /scratch/midway/cnetid/
 mkdir mpiblast
 ```
 
-
+## Step 2 and 2.5 are only necessary if you need to create a mpi compliant database.  There is already one created for the assignment. ##
 ### Step 2. Set up a database (See step 2.5 first)
 The default `nr` database at RCC does not work with `mpiBlast`.  You will need to create one for yourself and make sure that it is in an accessible location.
 * Get a database.  In this case, we are downloading nr from NCBI.
