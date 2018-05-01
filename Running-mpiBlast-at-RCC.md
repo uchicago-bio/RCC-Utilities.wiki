@@ -7,16 +7,16 @@ Data=/software/mpiblast-trunk-el6-x86_64/data/
 [BLAST]
 # Pdb-subset database 
 # BLASTDB=/scratch/midway/abinkowski/mpiblast/db
-BLASTDB=/project/mpcs56420/databases/mpiblast-nr
+BLASTDB=/project/mpcs56420/db/mpiblast-nr
 
 ### BLASTMAT - is in 99% of use cases the same as the "Data" above, where matrices are stored.
 BLASTMAT=/software/mpiblast-trunk-el6-x86_64/data/
 
 [mpiBLAST]
 ### Shared - is some dir where you want to read/write database files
-# Path for pdf-subset database
+# Path for pdb-subset database
 # Shared=/scratch/midway/abinkowski/mpiblast/db
-Shared=/project2/mpcs56420/databases/mpiblast-nr
+Shared=/project2/mpcs56420/db/mpiblast-nr
 
 ### Local - is a dir  that can be seen on local node, so somewhere under /scratch should be fine
 Local=/scratch/midway2/abinkowski/mpiblast
