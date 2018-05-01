@@ -2,26 +2,23 @@
 You will need to create  a text file name `.ncbirc` file in your `/home/` directory.  This file gets exported to the worker nodes so that they know where to find external files necessary to run a job.  Here is an example file:
 ```
 [NCBI]
+### Data - this is where blast grabs the scoring matrices,
 Data=/software/mpiblast-trunk-el6-x86_64/data/
 
 [BLAST]
-# Pdb-subset database 
-# BLASTDB=/scratch/midway/abinkowski/mpiblast/db
-BLASTDB=/project/mpcs56420/db/mpiblast-nr
+BLASTDB=/project2/mpcs56420/db/mpi
 
 ### BLASTMAT - is in 99% of use cases the same as the "Data" above, where matrices are stored.
 BLASTMAT=/software/mpiblast-trunk-el6-x86_64/data/
 
 [mpiBLAST]
 ### Shared - is some dir where you want to read/write database files
-# Path for pdb-subset database
-# Shared=/scratch/midway/abinkowski/mpiblast/db
-Shared=/project2/mpcs56420/db/mpiblast-nr
+Shared=/project2/mpcs56420/db/mpi
 
-### Local - is a dir  that can be seen on local node, so somewhere under /scratch should be fine
+### Local - is a dir on the local node, so somewhere under /scratch should be fine
 Local=/scratch/midway2/abinkowski/mpiblast
-```
 
+```
 You will need to set up the `mpiblast` directories under your own `/scratch/` directory.
 
 ```bash
