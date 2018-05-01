@@ -32,7 +32,7 @@ Edit the [slurm submission script](https://github.com/uchicago-bio/RCC-Utilities
 
 ***
 
-# Optional Steps to Create a mpi compliant database #
+# Optional Step to Create a mpi compliant database #
 The following are only necessary if you need to create a mpi compliant database.  There is already one created for the assignment.
 
 ### Step 3. Set up a database (See step 3.5 first)
@@ -53,9 +53,3 @@ mv nr* /scratch/midway/abinkowski/mpiblast
 sinteractive --partition=bigmem --nodes=1 --exclusive --time=03:00:00
 mpiformatdb --nfrags=32 -i nr -o T 
 ``` 
-
-## Step 3.5 (Use the database I created)
-I created a database at `/project2/mpcs56420/db/pdb/`.  This is a version of the Protein Data Bank.  You should copy all of these files to `/scratch/midway/cnetid/mpiblast/db` to use.  The `nr` database hosted at RCC is not compatible with this version of `mpiBlast`.
-```
-cp /project/mpcs56420/databases/pdb/* /scratch/midway/cnetid/mpiblast/db
-```
